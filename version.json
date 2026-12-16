@@ -1,6 +1,7 @@
 {
     "version": "2.1",
-    "url": "https://github.com/aleksandrlogv-design/konstruktor-testov/releases/download/v2.0/Konstruktor_Testov_Setup.exe",
-    "sha256": "416263B337589224B8B69F8CB50B987A2A1BAC969448C5AFF4CD2454E851A924",
-    "info": "Исправления и улучшения"
+    "url": "https://github.com/aleksandrlogv-design/konstruktor-testov/releases/download/v2.1/Установщик_Конструктор_тестов.exe",
+    "sha256": "F070B5530759E89A5BE7F70654451AFFC5E4C781D90565EE8AC30E52731B3ED6",
+    "info": "Новая полоса загрузки обновления с линейкой"
 }
+
