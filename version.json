@@ -1,6 +1,6 @@
 {
-    "version":  "3.2",
-    "url":  "https://github.com/aleksandrlogv-design/konstruktor-testov/releases/download/v3.2/Konstruktor_Testov_Setup.exe",
-    "sha256":  "e6a4ee8572569a2251f9e038caedb7fb8ad0b678df4a06157eff07283479fb16",
-    "info":  "Версия 3.2: добавлена отправка проблемных файлов автору, 30-дневный пробный период и защита лицензии."
+    "version":  "3.4",
+    "url":  "https://github.com/aleksandrlogv-design/konstruktor-testov/releases/download/v3.4/Konstruktor_Testov_Setup.exe",
+    "sha256":  "789dc9864f484be89fc01824a223f9ddfc08e71f1c711ec30250d5382824c77e",
+    "info":  "Версия 3.4: добавлена отправка проблемных файлов автору, 30-дневный пробный период и защита лицензии."
 }
